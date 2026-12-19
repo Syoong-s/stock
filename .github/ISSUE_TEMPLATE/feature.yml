@@ -1,0 +1,18 @@
+name: 功能建议
+description: 说明一个使用场景和可验证的改进
+title: "[建议] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 遇到的问题
+      description: 可用虚构代码描述日常操作，请勿披露个人信息。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 希望看到的效果
+      description: 请说明如何判断功能达到预期，以及对资源消耗、隐私或研究费用的考虑。
+    validations:
+      required: true

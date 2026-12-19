@@ -1,0 +1,42 @@
+name: 报告问题
+description: 反馈启动、行情、研究、计算或界面异常
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先查看 README 的排查说明。请勿贴出密钥、账户、订阅列表、持仓、完整网络响应或数据目录。截图请遮挡个人信息。安全问题请按 SECURITY.md 私下报告。
+  - type: input
+    id: version
+    attributes:
+      label: 观微版本和系统
+      description: 请写明使用指南中的版本、Windows 版本、x64 或 ARM64，以及系统缩放。
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及功能
+      options:
+        - 启动或更新
+        - 订阅与行情
+        - 本地模型与预测记录
+        - 联网研究
+        - 设置与显示
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 如何复现
+      description: 请尽可能使用离线演示或公开示例。行情问题请注明北京时间、交易所、数据时间与是否在盘中。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 预期行为与实际结果
+      description: 可附去除个人信息的错误提示。研究问题只需服务类型和模型名称。
+    validations:
+      required: true
